@@ -249,6 +249,32 @@ let pileNote = null;
   pileNote = { bottom };
 }
 
+// ---------- positions: finished grid ----------
+// A tidy grid, alphabetical, nothing overlapping: each row sits on a common
+// baseline, with a little jitter and tilt so it doesn't look machine-made.
+{
+  const fin = objects.filter((o) => o.st === "finished").sort((a, b) => (a.series || a.top.t).localeCompare(b.series || b.top.t, "en", { sensitivity: "base" }));
+  const GCOLS = 6, cellW = W / GCOLS;
+  let y = 44;
+  for (let i = 0; i < fin.length; i += GCOLS) {
+    const row = fin.slice(i, i + GCOLS);
+    const rowH = Math.max(...row.map((o) => o.h));
+    const inset = (GCOLS - row.length) * cellW / 2; // centre a short last row
+    row.forEach((o, c) => {
+      const R = rng(o.key + "grid");
+      const cx = inset + (c + 0.5) * cellW;
+      o.grid = { x: Math.round(cx - o.w / 2 + (R() - 0.5) * 6), y: Math.round(y + rowH - o.h + (R() - 0.5) * 4), r: round((R() - 0.5) * 3) };
+    });
+    y += rowH + 58;
+  }
+  // sanity check: no two finished objects may touch in the grid (with tilt slack)
+  for (let a = 0; a < fin.length; a++) for (let b = a + 1; b < fin.length; b++) {
+    const A = fin[a], B = fin[b], m = 6;
+    const hit = A.grid.x - m < B.grid.x + B.w && B.grid.x - m < A.grid.x + A.w && A.grid.y - m < B.grid.y + B.h && B.grid.y - m < A.grid.y + A.h;
+    if (hit) throw new Error(`finished grid overlap: ${A.key} / ${B.key}`);
+  }
+}
+
 // ---------- notes ----------
 function bbox(list, pick) {
   const xs = list.map((o) => pick(o));
@@ -346,7 +372,7 @@ const data = {
   objects: Object.fromEntries(objects.map((o) => [o.key, {
     st: o.st, kind: o.kind, series: o.series || "",
     x: o.x, y: o.y, w: o.w, h: o.h, r: o.r, z: o.z,
-    read: o.read || null, pile: o.pile || null,
+    read: o.read || null, pile: o.pile || null, grid: o.grid || null,
     members: o.members.map((m) => ({ id: m.id, t: m.t, a: m.a, fmt: m.fmt, st: m.st, isbn: m.isbn, edition: m.edition, note: m.note, img: m.img, w: m.w, h: m.h, single: m.single, sp: m.sp, spf: m.spf, pages: m.pages })),
   }])),
 };

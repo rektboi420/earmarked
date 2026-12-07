@@ -18,12 +18,13 @@
     let x = d.x, y = d.y, w = d.w, h = d.h, r = d.r, sc = 1, z = d.z;
     if (on && mode === "reading" && d.read) ({ x, y, r } = d.read), (sc = 1.35), (z = 900);
     if (on && mode === "tbr" && d.pile) ({ x, y, w, h, r, z } = d.pile);
+    if (on && mode === "read" && d.grid) ({ x, y, r } = d.grid);
     return { on, x, y, w, h, r, sc, z };
   }
 
   function apply() {
     surface.dataset.mode = mode;
-    let bottom = DATA.surfaceH;
+    let bottom = mode === "read" ? 0 : DATA.surfaceH;
     for (const o of objs) {
       const d = DATA.objects[o.dataset.key];
       const g = geometry(o, d);
@@ -38,7 +39,7 @@
       o.style.height = g.h + "px";
       o.style.transform = `rotate(${g.r}deg) scale(${g.sc})`;
       o.style.zIndex = g.z;
-      o.style.opacity = g.on ? 1 : 0.08;
+      o.style.opacity = g.on ? 1 : mode === "read" ? 0 : 0.08; // the finished grid gets a clean page
       if (g.on) bottom = Math.max(bottom, g.y + g.h * g.sc + 40);
     }
     digital.hidden = mode !== "read";
@@ -47,7 +48,9 @@
   }
 
   // scale the 1144px surface down on narrower screens
-  function fit(bottom = DATA.surfaceH) {
+  let lastBottom = DATA.surfaceH;
+  function fit(bottom = lastBottom) {
+    lastBottom = bottom;
     if (mobile.matches) { surface.style.transform = ""; wrap.style.height = ""; return; }
     const k = Math.min(1, wrap.clientWidth / DATA.W);
     surface.style.transform = k < 1 ? `scale(${k})` : "";
