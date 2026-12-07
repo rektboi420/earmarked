@@ -19,6 +19,7 @@ import { loadLibrary, ROOT } from "./lib.mjs";
 const PIPELINE_VERSION = 5;
 const COVERS_DIR = path.join(ROOT, "covers");
 const FALLBACK_DIR = path.join(COVERS_DIR, "fallback");
+const MANUAL_DIR = path.join(COVERS_DIR, "manual"); // your own images: always win, nothing is fetched
 const GEN_FILE = path.join(ROOT, "data", "generated.json");
 const REPORT_FILE = path.join(ROOT, "cover-report.md");
 const UA = "Mozilla/5.0 (compatible; earmarked-covers/1.0)";
@@ -99,17 +100,20 @@ function hashKey(it) {
     trim: it.trim || "",
     pages: it.pages || "",
     fallback: fallbackFile(it.id) ? fs.statSync(fallbackFile(it.id)).size : 0,
+    manual: manualFile(it.id) ? fs.statSync(manualFile(it.id)).size : 0,
   };
   return crypto.createHash("sha1").update(JSON.stringify(relevant)).digest("hex").slice(0, 12);
 }
 
-function fallbackFile(id) {
-  for (const ext of [".png", ".jpg", ".jpeg", ".webp"]) {
-    const p = path.join(FALLBACK_DIR, id + ext);
+function findImage(dir, id) {
+  for (const ext of [".png", ".jpg", ".jpeg", ".webp", ".PNG", ".JPG", ".JPEG", ".WEBP"]) {
+    const p = path.join(dir, id + ext);
     if (fs.existsSync(p)) return p;
   }
   return null;
 }
+const fallbackFile = (id) => findImage(FALLBACK_DIR, id);
+const manualFile = (id) => findImage(MANUAL_DIR, id);
 
 // ---------- image processing ----------
 // Returns { img: sharp pipeline input buffer (trimmed, flattened), w, h, flags } or throws.
@@ -376,11 +380,14 @@ async function processItem(it) {
 
   // Sources are tried in the brief's order. The first one that is sharp enough wins;
   // if none is, the largest usable one is kept (and flagged as low resolution).
-  const srcs = sourcesFor(it);
+  const manual = manualFile(it.id);
+  const srcs = manual
+    ? [["your image (covers/manual)", async () => ({ buf: fs.readFileSync(manual), url: path.relative(ROOT, manual), source: "your image (covers/manual)", minH: MIN_H_FALLBACK })]]
+    : sourcesFor(it);
   for (const [label, fn] of srcs) {
     try {
       const got = await fn();
-      const prep = await prepare(got.buf, it);
+      const prep = await prepare(got.buf, it, got.minH);
       const cand = { ...got, ...prep };
       if (!chosen || cand.h > chosen.h) chosen = cand;
       if (prep.h >= LOWRES_H) { attempts.push(`${label}: ok`); break; }
@@ -389,7 +396,7 @@ async function processItem(it) {
       attempts.push(`${label}: ${e.message}`);
     }
   }
-  if (!it.locg && it.type === "comic") attempts.push("League of Comic Geeks: no issue link in library.yaml (site search is behind a bot check)");
+  if (!manual && !it.locg && it.type === "comic") attempts.push("League of Comic Geeks: no issue link in library.yaml (site search is behind a bot check)");
 
   let usedFallback = false;
   if (!chosen) {
