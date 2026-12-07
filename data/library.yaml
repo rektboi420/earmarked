@@ -1503,3 +1503,14 @@
   pages: 256
   trim: "5.5 x 8.5"
   cover_url: https://images.penguinrandomhouse.com/cover/9781799502890
+  
+- id: the ball is round
+  title: The Ball is Round: A Global History of Football 
+  creator: David Goldblatt
+  type: book
+  format: paperback
+  status: to read
+  date_added: 2026-12-08
+  isbn: "9780141015828"
+  pages: 992
+  check: ISBN confirmed from physical copy
