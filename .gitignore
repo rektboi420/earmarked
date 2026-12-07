@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+# original handoff bundle stays local (reference images, raw spreadsheet)
+earmarked-handoff/
+.cache/
+dist/
