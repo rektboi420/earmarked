@@ -1,6 +1,6 @@
 # Cover report
 
-Generated 2026-12-07 19:02 UTC by `scripts/covers.mjs`. Nothing here is invented: every value says where it came from in `data/generated.json`.
+Generated 2026-12-07 22:39 UTC by `scripts/covers.mjs`. Nothing here is invented: every value says where it came from in `data/generated.json`.
 
 **136 items.** 136 have a cover, 0 don't. 0 of the covers are the old fallback images because every fetch failed.
 
