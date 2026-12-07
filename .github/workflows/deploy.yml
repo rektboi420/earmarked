@@ -1,0 +1,80 @@
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      refetch:
+        description: "Which covers to fetch again"
+        type: choice
+        options: [only new or changed, everything that failed, every single cover]
+        default: only new or changed
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Stamp date_added on new items
+        run: node scripts/stamp-dates.mjs
+
+      - name: Fetch covers
+        env:
+          GOOGLE_BOOKS_API_KEY: ${{ secrets.GOOGLE_BOOKS_API_KEY }}
+        run: |
+          case "${{ inputs.refetch }}" in
+            "everything that failed") node scripts/covers.mjs --retry-failed ;;
+            "every single cover") node scripts/covers.mjs --force ;;
+            *) node scripts/covers.mjs ;;
+          esac
+
+      - name: Build site
+        run: node scripts/build.mjs
+
+      - name: Save generated files back to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/library.yaml data/generated.json data/layout.json covers cover-report.md
+          if git diff --cached --quiet; then
+            echo "nothing generated changed"
+          else
+            git commit -m "Update covers and layout [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
