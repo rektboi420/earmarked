@@ -3,7 +3,7 @@
 # Required: id (lowercase-with-dashes, never reuse), title, type, format, status.
 # type: book | comic | graphic novel
 # format: paperback | hardcover | single issue | compact edition | paperback collection | hardcover collection | manga volume
-# status: reading | to read | finished
+# status: reading | to read | finished   ("unread" also works and counts as to read)
 # Optional: creator, isbn, locg (League of Comic Geeks link), pages, trim ("width x height" in inches),
 #   cover_url, note (shown in handwriting on the library card), check (private reminder, never shown).
 # date_added is filled in automatically when you push a new block. Leave it out.

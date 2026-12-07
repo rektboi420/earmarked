@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>earmarked · saheb's library</title>
+<meta name="description" content="saheb's books, comics & graphic novels. mumbai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 3h14l6 6v20H6z' fill='%23fff' stroke='%231b1a17' stroke-width='2'/%3E%3Cpath d='M20 3v6h6' fill='%23ebe7de' stroke='%231b1a17' stroke-width='2'/%3E%3C/svg%3E">
+</head>
+<body>
+<div class="page">
+  <div class="earmark" aria-hidden="true"></div>
+
+  <header class="top">
+    <div>
+      <h1>earmarked</h1>
+      <p class="sub">saheb's books, comics &amp; graphic novels. mumbai.</p>
+    </div>
+    <div class="meta mono">
+      <div class="counter"><span>you are reader no.</span><span class="digits">000001</span></div>
+      <span>last updated by hand · {{UPDATED}}</span>
+    </div>
+  </header>
+
+  <nav class="filters" aria-label="Filter the shelf">
+    <button class="flt" type="button" data-mode="all" aria-pressed="true">everything</button>
+    <button class="flt" type="button" data-mode="reading" aria-pressed="false">reading</button>
+    <button class="flt" type="button" data-mode="tbr" aria-pressed="false">to read</button>
+    <button class="flt" type="button" data-mode="read" aria-pressed="false">finished</button>
+  </nav>
+
+  <main>
+    <h2 class="sr-only">{{COUNTS}}</h2>
+    <div class="surface-wrap" style="height:{{SURFACE_H}}px">
+      <div class="surface" style="height:{{SURFACE_H}}px">
+{{NOTES}}
+{{OBJECTS}}
+      </div>
+    </div>
+
+    <section class="digital" hidden>
+      <h2>also finished, read digitally</h2>
+      <ol>
+{{DIGITAL}}
+      </ol>
+    </section>
+  </main>
+</div>
+
+<div class="overlay" role="dialog" aria-modal="true" aria-label="Library card" hidden>
+  <button class="putback" type="button">put it back</button>
+  <div class="overlay-body"></div>
+</div>
+
+<script id="data" type="application/json">{{DATA}}</script>
+<script src="app.js"></script>
+</body>
+</html>

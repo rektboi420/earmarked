@@ -5,3 +5,6 @@ earmarked-handoff/
 .cache/
 dist/
 contact-sheet.jpg
+/.playwright-mcp/
+screenshots/
+.claude/
