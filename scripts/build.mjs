@@ -327,7 +327,7 @@ function objectHtml(o) {
   }
   const pileLabel = o.kind === "stack" ? (n > 1 ? `${o.series} #${o.members[0].num}–${o.members[n - 1].num}` : it.t) : it.t;
   const pileSur = o.kind === "stack" ? (n > 1 ? `×${n}` : (it.sur || "").toUpperCase()) : (it.sur || "").toUpperCase();
-  return `<button class="obj${o.kind === "stack" ? " stack" : ""}" type="button" data-key="${esc(o.key)}" data-st="${esc(o.st)}" aria-label="${esc(o.label)}, ${esc(o.st)}" style="left:${o.x}px;top:${o.y}px;width:${o.w}px;height:${o.h}px;transform:rotate(${o.r}deg);z-index:${o.z};--w:${o.w}px;--ar:${o.w}/${o.h};--mr:${round(o.r / 2)}deg">
+  return `<button class="obj${o.kind === "stack" ? " stack" : ""}" type="button" data-key="${esc(o.key)}" data-st="${esc(o.st)}" aria-label="${esc(o.label)}, ${esc(o.st)}" style="left:${o.x}px;top:${o.y}px;width:${o.w}px;height:${o.h}px;transform:rotate(${o.r}deg);z-index:${o.z};--w:${o.w}px;--ar:${o.w}/${o.h};--mr:${o.r}deg">
 <div class="lift">${fan.join("")}
 ${coverLayer(it, `box-shadow:${shadow(o)}`)}
 ${it.single ? '<div class="bag"></div>' : ""}

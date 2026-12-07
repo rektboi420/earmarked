@@ -104,15 +104,21 @@ h1 { margin: 0; font-size: 64px; font-weight: bold; letter-spacing: -0.02em; lin
 }
 
 /* mobile: a loose single column, nothing positioned */
-@media (max-width: 720px) {
+/* narrower screens keep the collage, scaled down to fit */
+@media (max-width: 900px) {
+  .page { padding: 32px 20px 56px; }
+}
+
+/* phones: an overlapping, tilted single pile instead of the scaled collage */
+@media (max-width: 520px) {
   .page { padding: 28px 16px 48px; }
   h1 { font-size: 48px; }
   .meta { align-items: flex-start; }
   .flt { font-size: 20px; }
   .surface-wrap { height: auto !important; padding-top: 28px; }
-  .surface { position: static; width: auto; height: auto !important; transform: none !important; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 34px 22px; }
+  .surface { position: static; width: auto; height: auto !important; transform: none !important; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 0; padding: 10px 8px 0; }
   .note { display: none; }
-  .obj { position: relative !important; left: auto !important; top: auto !important; transform: rotate(var(--mr, 0deg)) !important; z-index: auto !important; width: min(var(--w), 42vw) !important; height: auto !important; aspect-ratio: var(--ar); }
+  .obj { position: relative !important; left: auto !important; top: auto !important; transform: rotate(var(--mr, 0deg)) !important; z-index: auto !important; width: min(var(--w), 47vw) !important; height: auto !important; aspect-ratio: var(--ar); margin: -16px -13px 0; }
   .obj.off { display: none; }
   .surface[data-mode="tbr"] .obj.on .cover, .surface[data-mode="tbr"] .obj.on .bag, .surface[data-mode="tbr"] .obj.on .fan, .surface[data-mode="tbr"] .obj.on .count { opacity: 1; }
   .surface[data-mode="tbr"] .obj.on .spine { opacity: 0; }

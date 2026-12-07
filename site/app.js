@@ -8,7 +8,7 @@
   const overlay = document.querySelector(".overlay");
   const body = overlay.querySelector(".overlay-body");
   const putback = overlay.querySelector(".putback");
-  const mobile = window.matchMedia("(max-width: 720px)");
+  const mobile = window.matchMedia("(max-width: 520px)");
   const MODES = { all: "everything", reading: "reading", tbr: "to read", read: "finished" };
   let mode = "all";
 
