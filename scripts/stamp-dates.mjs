@@ -4,8 +4,12 @@
 import fs from "node:fs";
 import path from "node:path";
 import { loadLibrary, ROOT } from "./lib.mjs";
+import { tidyFile } from "./tidy.mjs";
 
 const FILE = path.join(ROOT, "data", "library.yaml");
+const fixes = tidyFile(FILE);
+if (fixes.length) console.log(`tidied:\n  ${fixes.join("\n  ")}`);
+
 const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date()); // YYYY-MM-DD
 
 const missing = loadLibrary().filter((it) => !it.date_added).map((it) => it.id);

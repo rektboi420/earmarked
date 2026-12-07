@@ -29,7 +29,9 @@ That's it. The cover, page count, size and spine colour are looked up from the I
 - `status`: `reading`, `to read` (or `unread`) or `finished`.
 - Optional: `note:` (a line in your words, handwritten on the library card), `pages:`, `trim: "5.5 x 8.25"` (inches), `cover_url:` (a direct link to a cover image).
 
-If you make a typo, the build stops and the error on the **Actions** tab names the item that's wrong.
+Small slips are fixed for you on the next build: a title with a colon in it (`Title: Subtitle`) gets wrapped in quotes, and an id with capitals or spaces (`The Ball is Round`) becomes `the-ball-is-round`. The tidied version is saved back into the file.
+
+If something else is wrong, the build stops and the site keeps showing the last good version. The error on the **Actions** tab names the item that's wrong.
 
 ## Change a status
 

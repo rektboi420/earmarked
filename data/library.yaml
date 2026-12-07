@@ -7,6 +7,7 @@
 # Optional: creator, isbn, locg (League of Comic Geeks link), pages, trim ("width x height" in inches),
 #   cover_url, note (shown in handwriting on the library card), check (private reminder, never shown).
 # date_added is filled in automatically when you push a new block. Leave it out.
+# Titles with a colon get quoted and ids with spaces get dashes automatically on the next build.
 
 - id: money
   title: Money
@@ -1503,9 +1504,9 @@
   pages: 256
   trim: "5.5 x 8.5"
   cover_url: https://images.penguinrandomhouse.com/cover/9781799502890
-  
-- id: the ball is round
-  title: The Ball is Round: A Global History of Football 
+
+- id: the-ball-is-round
+  title: "The Ball is Round: A Global History of Football"
   creator: David Goldblatt
   type: book
   format: paperback

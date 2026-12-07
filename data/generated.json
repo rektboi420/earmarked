@@ -4099,6 +4099,38 @@
     "n": 256,
     "source": "library.yaml"
    }
+  },
+  "the-ball-is-round": {
+   "key": "5c06458cc898",
+   "checkedAt": "2026-12-07T19:02:28.453Z",
+   "attempts": [
+    "Open Library: ok but low-res (324×500)",
+    "Google Books: HTTP 429",
+    "Penguin Random House: ok but low-res (259×400)"
+   ],
+   "notes": [
+    "low resolution (324×500)"
+   ],
+   "spine": "#88a766",
+   "spineText": "#1b1a17",
+   "cover": "covers/the-ball-is-round.webp",
+   "coverPx": [
+    583,
+    900
+   ],
+   "coverSource": "Open Library",
+   "coverUrl": "https://covers.openlibrary.org/b/isbn/9780141015828-L.jpg?default=false",
+   "ok": true,
+   "fallback": false,
+   "trim": {
+    "w": 5.1,
+    "h": 7.8,
+    "source": "default for prose paperback"
+   },
+   "pages": {
+    "n": 992,
+    "source": "library.yaml"
+   }
   }
  }
 }

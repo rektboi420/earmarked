@@ -1,10 +1,10 @@
 # Cover report
 
-Generated 2026-12-07 18:47 UTC by `scripts/covers.mjs`. Nothing here is invented: every value says where it came from in `data/generated.json`.
+Generated 2026-12-07 19:02 UTC by `scripts/covers.mjs`. Nothing here is invented: every value says where it came from in `data/generated.json`.
 
-**135 items.** 135 have a cover, 0 don't. 0 of the covers are the old fallback images because every fetch failed.
+**136 items.** 136 have a cover, 0 don't. 0 of the covers are the old fallback images because every fetch failed.
 
-Covers by source: Penguin Random House 18 · Open Library 2 · sheet cover url 85 · your image (covers/manual) 30
+Covers by source: Penguin Random House 18 · Open Library 3 · sheet cover url 85 · your image (covers/manual) 30
 
 ## No cover (0)
 
@@ -39,7 +39,7 @@ League of Comic Geeks is behind a bot check, so variant covers could not be matc
 - **Soma TP** (`soma`): cover shape differs from trim size by 9% (wrong image or wrong size?)
 - **These Savage Shores: Compact TP** (`these-savage-shores-compact`): compact edition that isn't DC/Oni: used the DC/Oni compact size
 
-## Low resolution (fine on the collage, soft when opened) (16)
+## Low resolution (fine on the collage, soft when opened) (17)
 
 No source had a cover at least 700px tall. A better `cover_url:` fixes any of these.
 
@@ -59,8 +59,9 @@ No source had a cover at least 700px tall. A better `cover_url:` fixes any of th
 - **The One Hand and the Six Fingers TP** (`the-one-hand-and-the-six-fingers`): (260×400) from Penguin Random House
 - **The Uncanny Inhumans #17** (`the-uncanny-inhumans-17`): (362×534) from your image (covers/manual)
 - **Wonder Man #17** (`wonder-man-17`): (400×615) from your image (covers/manual)
+- **The Ball is Round: A Global History of Football** (`the-ball-is-round`): (324×500) from Open Library
 
-## Prose trim sizes that are defaults (7)
+## Prose trim sizes that are defaults (8)
 
 No publisher dimensions were found for these ISBNs, so the brief's defaults were used.
 
@@ -71,6 +72,7 @@ No publisher dimensions were found for these ISBNs, so the brief's defaults were
 - **Siddhartha** (`siddhartha`): 5.1×7.8 in (default for prose paperback)
 - **Dungeon Crawler Carl** (`dcc1`): 5.1×7.8 in (default for prose paperback)
 - **Carl's Doomsday Scenario** (`dcc2`): 5.1×7.8 in (default for prose paperback)
+- **The Ball is Round: A Global History of Football** (`the-ball-is-round`): 5.1×7.8 in (default for prose paperback)
 
 ## Page counts that are the 250 default (3)
 
