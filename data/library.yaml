@@ -1,0 +1,1505 @@
+# earmarked · the library
+# One block per thing I own. Copy a block, change it, push. That's it.
+# Required: id (lowercase-with-dashes, never reuse), title, type, format, status.
+# type: book | comic | graphic novel
+# format: paperback | hardcover | single issue | compact edition | paperback collection | hardcover collection | manga volume
+# status: reading | to read | finished
+# Optional: creator, isbn, locg (League of Comic Geeks link), pages, trim ("width x height" in inches),
+#   cover_url, note (shown in handwriting on the library card), check (private reminder, never shown).
+# date_added is filled in automatically when you push a new block. Leave it out.
+
+- id: money
+  title: Money
+  creator: Martin Amis
+  type: book
+  format: paperback
+  status: reading
+  date_added: 2026-12-07
+  isbn: "9780099461883"
+  pages: 464
+  check: ISBN confirmed from physical copy
+
+- id: dcc3
+  title: The Dungeon Anarchist's Cookbook
+  creator: Matt Dinniman
+  type: book
+  format: paperback
+  status: reading
+  date_added: 2026-12-07
+  isbn: "9780241816240"
+  check: ISBN confirmed from physical copy
+
+- id: ray-stories
+  title: The Collected Short Stories
+  creator: Satyajit Ray
+  type: book
+  format: paperback
+  status: reading
+  date_added: 2026-12-07
+  isbn: "9780143425052"
+  check: ISBN confirmed from physical copy
+
+- id: dream
+  title: Still in a Dream
+  creator: Simon Reynolds
+  type: book
+  format: paperback
+  status: to read
+  date_added: 2026-12-07
+  isbn: "9781399618373"
+  pages: 456
+  check: ISBN confirmed from physical copy
+
+- id: historian
+  title: Dear Historian
+  creator: Joff Winterhart & Joff Winterhart
+  type: graphic novel
+  format: hardcover
+  status: to read
+  date_added: 2026-12-07
+  isbn: "9781787332669"
+  pages: 192
+  cover_url: https://images.thenile.io/r1000/9781787332669.jpg
+  check: "check: missing verified trim size, confirm cover art matches the physical copy | not on LoCG"
+
+- id: antkind
+  title: Antkind
+  creator: Charlie Kaufman
+  type: book
+  format: paperback
+  status: to read
+  date_added: 2026-12-07
+  isbn: "9780008319502"
+  pages: 720
+  check: ISBN confirmed from physical copy
+
+- id: siddhartha
+  title: Siddhartha
+  creator: Hermann Hesse
+  type: book
+  format: paperback
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9780553208849"
+  pages: 144
+  check: ISBN confirmed from physical copy
+
+- id: dcc1
+  title: Dungeon Crawler Carl
+  creator: Matt Dinniman
+  type: book
+  format: paperback
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9780241816271"
+  pages: 464
+  check: ISBN confirmed from physical copy
+
+- id: dcc2
+  title: Carl's Doomsday Scenario
+  creator: Matt Dinniman
+  type: book
+  format: paperback
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9780241816233"
+  pages: 384
+  check: ISBN confirmed from physical copy
+
+- id: revolution
+  title: "Revolution: Ange Postecoglou: The Man, the Methods and the Mastery"
+  creator: John Greechan
+  type: book
+  format: paperback
+  status: finished
+  date_added: 2026-12-07
+  pages: 234
+  trim: "5.45 x 8.5"
+  check: "ISBN pending: check physical copy. The sheet had 9781913759209 but it is unconfirmed, so no cover is fetched. Add isbn: once confirmed."
+
+- id: absolute-batman-2025-annual-1
+  title: "Absolute Batman 2025 Annual #1"
+  creator: Daniel Warren Johnson, James Harren, Meredith McClaren & Daniel Warren Johnson, James Harren, Meredith McClaren
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 48
+  cover_url: https://media.graphicpolicy.com/2025/10/Absolute-Batman-2025-Annual-1-1-scaled-1200x1845.jpg
+  check: cover sent (absbatman.png) confirmed as this issue
+
+- id: absolute-batman-ark-m-special-1
+  title: "Absolute Batman: Ark M Special #1"
+  creator: Scott Snyder, Frank Tieri & Joshua Hixson
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 25
+  cover_url: https://i.ebayimg.com/00/s/MTYwMFgxMDQw/z/Ry0AAeSwxJ9pKzOI/%24_57.JPG?set_id=880000500F
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: absolute-jafar
+  title: Absolute Jafar TP
+  creator: Sarnath Banerjee & Sarnath Banerjee
+  type: graphic novel
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9789369897025"
+  pages: 272
+  cover_url: https://quintype-dropbox.s3-accelerate.amazonaws.com/openthemagazine.quintype.com/2026-02-26/4p33yf2w/CitiesofDrift2.jpg
+  check: "check: missing verified trim size, confirm cover art matches the physical copy"
+
+- id: absolute-wonder-woman-2026-annual-1
+  title: "Absolute Wonder Woman 2026 Annual #1"
+  creator: Kelly Thompson & Mattia De Iulis
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 32
+  cover_url: https://myshopville.com/cdn/shop/files/Absolute-Wonder-Woman-Annual-_1-Mattia-De-Iulis-CVR-A-2026-Comic-Book-Front.jpg?v=1770236283
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: alias-red-band-1
+  title: "Alias: Red Band #1"
+  creator: Sam Humphries & Geraldo Borges
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 36
+  cover_url: https://atomicbooks.com/cdn/shop/files/aliasredbnd1.jpg?v=1769008918
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: alias-red-band-2
+  title: "Alias: Red Band #2"
+  creator: Sam Humphries & Geraldo Borges
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 36
+  cover_url: https://cdn.marvel.com/u/prod/marvel/i/mg/a/10/69ce9404c2fe8/clean.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: all-star-superman-dc-compact-comics-edit
+  title: "All-Star Superman: DC Compact Comics Edition TP"
+  creator: Grant Morrison & Frank Quitely
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781779527257"
+  pages: 296
+  trim: "5.5 x 8.5"
+  cover_url: https://http2.mlstatic.com/D_Q_NP_2X_916847-MLA82157385152_022025-E.webp
+  check: "check: confirm cover art matches the physical copy"
+
+- id: amazing-spider-man-venom-death-spiral-1
+  title: "Amazing Spider-Man / Venom: Death Spiral #1"
+  creator: Joe Kelly, Al Ewing, Charles Soule & Jesús Saiz
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  cover_url: https://cdn.marvel.com/u/prod/marvel/i/mg/1/a0/691c958467d92/clean.jpg
+  check: "check: confirm full story credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: american-vampire-book-one-dc-compact-com
+  title: "American Vampire Book One: DC Compact Comics Edition TP"
+  creator: Scott Snyder, Stephen King & Rafael Albuquerque
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781779527349"
+  pages: 320
+  trim: "5.5 x 8.5"
+  cover_url: https://images.penguinrandomhouse.com/cover/9781779527349
+
+- id: assorted-crisis-events-vol-1
+  title: Assorted Crisis Events Vol. 1 TP
+  creator: Deniz Camp & Eric Zawadzki
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781534333963"
+  pages: 208
+  trim: "6.61 x 10.2"
+  cover_url: https://imagecomics.com/files/releases/0725IM449-hires.jpg
+  check: "check: confirm cover art matches the physical copy"
+
+- id: assorted-crisis-events-vol-2
+  title: Assorted Crisis Events Vol. 2 TP
+  creator: Deniz Camp & Eric Zawadzki
+  type: comic
+  format: paperback collection
+  status: to read
+  date_added: 2026-12-07
+  isbn: "9781534330948"
+  pages: 136
+  trim: "6.61 x 10.2"
+  cover_url: https://imagecomics.com/files/releases/0526IM0488_cvrA.jpg
+  check: "check: confirm cover art matches the physical copy"
+
+- id: batman-hush-dc-compact-comics-edition
+  title: "Batman: Hush – DC Compact Comics Edition TP"
+  creator: Jeph Loeb & Jim Lee
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781779527264"
+  pages: 312
+  trim: "5.5 x 8.5"
+  cover_url: https://images.penguinrandomhouse.com/cover/9781779527264
+
+- id: batman-year-one-15th-printing
+  title: "Batman: Year One TP 15th Printing"
+  creator: Frank Miller & David Mazzucchelli
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  check: "check: ISBN for standard paperback, verify December 2021 15th printing on indicia, missing physical page count, missing verified trim size, missing verified cover URL. ISBN 9781401263331 from the sheet is Batman: The Golden Age Vol. 1 (per Open Library), so it was taken out to stop the wrong cover. Add the right isbn: from the book."
+
+- id: batman-the-court-of-owls-saga-dc-compact
+  title: "Batman: The Court of Owls Saga – DC Compact Comics Edition TP"
+  creator: Scott Snyder & Greg Capullo, Jonathan Glapion
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781779527271"
+  pages: 304
+  trim: "5.5 x 8.5"
+  cover_url: https://images.price.tools/images/batman-court-owls-l-4DBoBGBP1.jpg
+  check: "check: confirm cover art matches the physical copy"
+
+- id: batman-static-beyond-1
+  title: "Batman / Static: Beyond #1"
+  creator: Evan Narcisse & Nikolas Draper-Ivey
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 24
+  cover_url: https://myshopville.com/cdn/shop/files/Batman_Static-Beyond-_1-Nikolas-Draper-Ivey-CVR-A-2025-Comic-Book-front.jpg?v=1762822829
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: batman-static-beyond-2
+  title: "Batman / Static: Beyond #2"
+  creator: Evan Narcisse & Nikolas Draper-Ivey
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 24
+  cover_url: https://www.flickeringmyth.com/comic-book-preview-batman-static-beyond-2/batman-static-beyond-2-2/
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: batman-static-beyond-3
+  title: "Batman / Static: Beyond #3"
+  creator: Evan Narcisse & Nikolas Draper-Ivey
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 24
+  cover_url: https://www.midtowncomics.com/images/PRODUCT/XL/2512080_xl.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: batman-static-beyond-4
+  title: "Batman / Static: Beyond #4"
+  creator: Evan Narcisse & Nikolas Draper-Ivey
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 24
+  cover_url: https://image.keycollectorcomics.com/media/c93fa26a-e4e0-49da-9adb-7cafed0e580d.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: batman-static-beyond-5
+  title: "Batman / Static: Beyond #5"
+  creator: Evan Narcisse & Nikolas Draper-Ivey
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  pages: 24
+  cover_url: https://www.midtowncomics.com/images/PRODUCT/XL/2531437_xl.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: batman-earth-one-complete-collection
+  title: "Batman: Earth One Complete Collection TP"
+  creator: Geoff Johns & Gary Frank
+  type: comic
+  format: paperback collection
+  status: to read
+  date_added: 2026-12-07
+  isbn: "9781779516343"
+  pages: 464
+  cover_url: https://static.dc.com/dc/files/default_images/BME1CC%2520%2528Cover%2529_62e806870dbbe5.11808203.jpg
+  check: "check: missing verified trim size, confirm cover art matches the physical copy"
+
+- id: batman-the-black-mirror-2016-edition
+  title: "Batman: The Black Mirror TP 2016 Edition"
+  creator: Scott Snyder & Jock, Francesco Francavilla
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781401232078"
+  pages: 304
+  check: "check: Verify June 2016 printing against indicia, missing verified trim size, missing verified cover URL"
+
+- id: batman-the-imposter
+  title: "Batman: The Imposter HC"
+  creator: Mattson Tomlin & Andrea Sorrentino
+  type: comic
+  format: hardcover collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781779514325"
+  pages: 168
+  cover_url: https://atomicbooks.com/cdn/shop/products/batmantheimpostertp.jpg?v=1677388888
+  check: "check: missing verified trim size, confirm cover art matches the physical copy"
+
+- id: batman-the-long-halloween-dc-compact-com
+  title: "Batman: The Long Halloween – DC Compact Comics Edition TP"
+  creator: Jeph Loeb & Tim Sale
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781799502883"
+  pages: 376
+  trim: "5.5 x 8.5"
+  cover_url: https://i5.walmartimages.com/seo/DC-Compact-Comics-Batman-The-Long-Halloween-DC-Compact-Comics-Edition-Paperback-9781799502883_831cafeb-ee73-49fc-9e07-692fb6b38fe9.849f7cccd1ad2a35c52e7a6335d920a8.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768
+  check: "check: confirm cover art matches the physical copy"
+
+- id: batwoman-1
+  title: "Batwoman #1"
+  creator: Greg Rucka & DaNi
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 22
+  cover_url: https://goldenapplecomics.com/cdn/shop/files/BW_Cv01_00111.jpg?v=1771633576
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: batwoman-2
+  title: "Batwoman #2"
+  creator: Greg Rucka & DaNi
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 22
+  cover_url: https://imgix-media.wbdndc.net/ingest/book/preview/b1348039-1fe7-4caf-96f4-7197595055ec/2a587e5a-536c-4e73-9d7d-dce80de68452/0.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: batwoman-elegy-dc-compact-comics-edition
+  title: "Batwoman: Elegy – DC Compact Comics Edition TP"
+  creator: Greg Rucka & J.H. Williams III
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781799501824"
+  pages: 240
+  trim: "5.5 x 8.5"
+  cover_url: https://images.penguinrandomhouse.com/cover/9781799501824
+
+- id: ben-10-1
+  title: "Ben 10 #1"
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 32
+  check: "check: verify physical page count against publisher or indicia, complete writer and artist credits, missing League of Comic Geeks issue URL, missing verified trim size, missing verified cover URL"
+
+- id: black-panther-60th-anniversary-special-1
+  title: "Black Panther 60th Anniversary Special #1"
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 52
+  cover_url: https://cdn.marvel.com/u/prod/marvel/i/mg/4/90/6983644fe57f3/clean.jpg
+  check: "check: verify physical page count against publisher or indicia, complete writer and artist credits, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: bleeding-hearts-1
+  title: "Bleeding Hearts #1"
+  creator: Deniz Camp & Stipan Morian
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 30
+  cover_url: https://imgix-media.wbdndc.net/asset/comics.series/bcb3470f-68df-49da-b8dd-ddf6afc9ddab/d5038e/box.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: bleeding-hearts-2
+  title: "Bleeding Hearts #2"
+  creator: Deniz Camp & Stipan Morian
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 22
+  cover_url: https://sifitoys.com/cdn/shop/files/dc-comics-inc-bleeding-hearts-2-cover-c-dillon-snook-card-stock-variant-mature-1213443070.jpg?v=1766965870&width=2048
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: bleeding-hearts-3
+  title: "Bleeding Hearts #3"
+  creator: Deniz Camp & Stipan Morian
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 22
+  cover_url: https://goldenapplecomics.com/cdn/shop/files/BLHRTS_CV3_00311.jpg?v=1773491634
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: bleeding-hearts-4
+  title: "Bleeding Hearts #4"
+  creator: Deniz Camp & Stipan Morian
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 22
+  cover_url: https://cdn.weeklydc.com/i/comix/dc/comic/5000000119/76194138556300411.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: catwoman-trail-of-the-catwoman-dc-compac
+  title: "Catwoman: Trail of the Catwoman – DC Compact Comics Edition TP"
+  creator: Ed Brubaker, Darwyn Cooke & Darwyn Cooke, Cameron Stewart, Mike Allred, Brad Rader
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781779527288"
+  pages: 336
+  trim: "5.5 x 8.5"
+  cover_url: https://images.penguinrandomhouse.com/cover/9781779527288
+
+- id: dc-marvel-batman-deadpool-1
+  title: "DC / Marvel: Batman / Deadpool #1"
+  creator: Grant Morrison, James Tynion IV, Scott Snyder, Tom Taylor & Dan Mora, Hayden Sherman, Bruno Redondo, Jorge Jiménez
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  locg: https://leagueofcomicgeeks.com/comic/1345478/dc-marvel-batman-deadpool-1
+  pages: 50
+  cover_url: https://www.cnv.co.il/content/images/thumbs/0009447_-batman-deadpool-1.png
+  check: "check: confirm full story credits, verify physical page count against publisher or indicia, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: dc-marvel-superman-spider-man-1-cover-g-
+  title: "DC / Marvel: Superman / Spider-Man #1 Cover G Gabriele Dell'Otto Variant"
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 76
+  cover_url: https://shopverse.com/cdn/shop/files/Superman_Spider-Man-_1-Gabrielle-Dell_Otto-CVR-G-2026-Comic-Book-Front.jpg?v=1773085320
+  check: "check: verify physical page count against publisher or indicia, complete writer and artist credits, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: dc-the-new-frontier-dc-compact-comics-ed
+  title: "DC: The New Frontier – DC Compact Comics Edition TP"
+  creator: Darwyn Cooke & Darwyn Cooke
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781799502340"
+  pages: 416
+  trim: "5.5 x 8.5"
+  cover_url: https://images.penguinrandomhouse.com/cover/9781799502340
+
+- id: dceased-dc-compact-comics-edition
+  title: "DCeased: DC Compact Comics Edition TP"
+  creator: Tom Taylor & Trevor Hairsine, Stefano Gaudiano, James Harren
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781799501633"
+  pages: 216
+  trim: "5.5 x 8.5"
+  cover_url: https://images.penguinrandomhouse.com/cover/9781799501633
+
+- id: daredevil-born-again-marvel-premier-coll
+  title: "Daredevil: Born Again – Marvel Premier Collection TP"
+  creator: Frank Miller & David Mazzucchelli
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781302965983"
+  pages: 280
+  cover_url: https://images.penguinrandomhouse.com/cover/9781302965983
+  check: "check: missing verified trim size"
+
+- id: daredevil-1-netease-games-marvel-rivals-
+  title: "Daredevil #1 NetEase Games Marvel Rivals Blind Bag Variant"
+  creator: Stephanie Phillips & Lee Garbett
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  cover_url: https://cdn.marvel.com/u/prod/marvel/i/mg/a/03/69b452d203776/clean.jpg
+  check: "blind bag: owns the Marvel Rivals cover; confirm which character if fetched cover differs"
+
+- id: daredevil-2
+  title: "Daredevil #2"
+  creator: Stephanie Phillips & Lee Garbett
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 36
+  cover_url: https://www.qualitycomix.com/images/size_t/comic_title_issue/027238/daredevil-2.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: daredevil-punisher-the-devil-s-trigger-1
+  title: "Daredevil / Punisher: The Devil's Trigger #1"
+  creator: Jimmy Palmiotti & Tommaso Bianchi
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 36
+  cover_url: https://atomicbooks.com/cdn/shop/files/daredpunishdt1.jpg?v=1764139313&width=3840
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: daredevil-punisher-the-devil-s-trigger-2
+  title: "Daredevil / Punisher: The Devil's Trigger #2"
+  creator: Jimmy Palmiotti & Tommaso Bianchi
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 32
+  cover_url: https://shop.thirdeyecomics.com/cdn/shop/files/marvel-comic-books-daredevil-punisher-the-devil-s-trigger-2-75960621442600211-prh-75960621442600211-1193755764.jpg?v=1758305840
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: daredevil-punisher-the-devil-s-trigger-3
+  title: "Daredevil / Punisher: The Devil's Trigger #3"
+  creator: Jimmy Palmiotti & Tommaso Bianchi
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  cover_url: https://www.midtowncomics.com/images/PRODUCT/XL/2503187_xl.jpg
+  check: "check: missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: daredevil-punisher-the-devil-s-trigger-4
+  title: "Daredevil / Punisher: The Devil's Trigger #4"
+  creator: Jimmy Palmiotti & Tommaso Bianchi
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 32
+  cover_url: https://image.keycollectorcomics.com/media/b1771436561736daredevil.punisher4.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: daredevil-punisher-the-devil-s-trigger-5
+  title: "Daredevil / Punisher: The Devil's Trigger #5"
+  creator: Jimmy Palmiotti & Tommaso Bianchi
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  cover_url: https://atomicbooks.com/cdn/shop/files/ddpunisher5.jpg?v=1768924508
+  check: "check: missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: doom-patrol-43
+  title: "Doom Patrol #43"
+  creator: Grant Morrison & Richard Case
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  pages: 36
+  cover_url: https://i.ebayimg.com/images/g/NW4AAOSwRelg1N1J/s-l1200.jpg
+  check: "check: confirm full story credits, verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: end-of-life-1
+  title: "End of Life #1"
+  creator: Kyle Starks & Steve Pugh
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  locg: https://leagueofcomicgeeks.com/comic/7603750/end-of-life-1
+  pages: 30
+  cover_url: https://image.keycollectorcomics.com/media/784e3d81-0b73-4938-8f3a-eaec62c92bbb.jpg
+  check: "check: verify physical page count against publisher or indicia, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: end-of-life-2
+  title: "End of Life #2"
+  creator: Kyle Starks & Steve Pugh
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 22
+  cover_url: https://images2.imgbox.com/53/0f/C3OWRdKh_o.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: end-of-life-3
+  title: "End of Life #3"
+  creator: Kyle Starks & Steve Pugh
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 22
+  cover_url: https://readcomicsonline.ru/uploads/manga/end-of-life-2026/chapters/3/01.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: enigma-1
+  title: "Enigma #1"
+  creator: Peter Milligan & Duncan Fegredo
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  cover_url: https://i.ebayimg.com/images/g/g5QAAOSwAGNnyygn/s-l1200.png
+  check: "check: missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: exquisite-corpses-vol-1
+  title: Exquisite Corpses Vol. 1 TP
+  creator: James Tynion IV & Michael Walsh
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781534331044"
+  pages: 144
+  cover_url: https://cdn.shopify.com/s/files/1/0674/5433/7265/files/9781534331044_p0.jpg?v=1768956110
+  check: "check: missing verified trim size, confirm cover art matches the physical copy"
+
+- id: exquisite-corpses-vol-2
+  title: Exquisite Corpses Vol. 2 TP
+  creator: James Tynion IV
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781534334687"
+  pages: 144
+  cover_url: https://cheapgraphicnovels.com/images/product/exquisite-corpses-volume-2-9781534334687_hr.jpg
+  check: "check: complete writer and artist credits, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: exquisite-corpses-vol-3
+  title: Exquisite Corpses Vol. 3 TP
+  creator: James Tynion IV, Jordie Bellaire, Tyler Boss, Che Grayson & Michael Walsh, Valentine De Landro, Gavin Fullerton, Marianna Ignazzi
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781534335714"
+  pages: 160
+  cover_url: https://imagecomics.com/files/releases/exquisite-corpses-vol-3-tp-CVRA.jpg
+  check: "check: missing verified trim size, confirm cover art matches the physical copy"
+
+- id: far-sector-dc-compact-comics-edition-2nd
+  title: "Far Sector: DC Compact Comics Edition TP 2nd Printing"
+  creator: N.K. Jemisin & Jamal Campbell
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781779527295"
+  pages: 296
+  trim: "5.5 x 8.5"
+  check: "check: ISBN for Compact edition, verify second-printing cover against your copy, missing verified cover URL"
+
+- id: god-is-dead-6-rafael-ortiz-carnage-wrapa
+  title: "God is Dead #6 Rafael Ortiz Carnage Wraparound Variant"
+  creator: Mike Costa & Juan Frigeri
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  cover_url: https://iwt.sfo2.cdn.digitaloceanspaces.com/cbr-covers/ea60f70ea4b88a50ccb65ddee5273a92_xl.jpg
+  check: "check: confirm full story credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: harley-quinn-the-gotham-city-sirens-dc-c
+  title: "Harley Quinn & The Gotham City Sirens: DC Compact Comics Edition TP"
+  creator: Paul Dini, Tony Bedard & Guillem March, David López
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781779527301"
+  pages: 320
+  trim: "5.5 x 8.5"
+  cover_url: https://static.dc.com/2023-12/HARLEY_QUINN_AND_THE_GOTHAM_CITY_SIRENS_DC_Compact_Comics.jpg
+  check: "check: confirm cover art matches the physical copy"
+
+- id: green-arrow-year-one-dc-compact-comics-e
+  title: "Green Arrow: Year One – DC Compact Comics Edition TP"
+  creator: Andy Diggle & Jock
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781799508083"
+  pages: 152
+  trim: "5.5 x 8.5"
+  cover_url: https://images.penguinrandomhouse.com/cover/9781799508083
+
+- id: hawkeye-my-life-as-a-weapon-marvel-premi
+  title: "Hawkeye: My Life as a Weapon – Marvel Premier Collection TP"
+  creator: Matt Fraction & David Aja, Javier Pulido, Steve Lieber, Jesse Hamm
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781302965556"
+  pages: 280
+  cover_url: https://images.penguinrandomhouse.com/cover/9781302965556
+  check: "check: missing verified trim size"
+
+- id: heroes-reborn-american-knights-1
+  title: "Heroes Reborn: American Knights #1"
+  creator: Paul Grist & Chris Allen
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  pages: 60
+  cover_url: https://cdn.marvel.com/u/prod/marvel/i/mg/5/f0/60afe2b070485/clean.jpg
+  check: "check: confirm full story credits, verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: immortal-legend-batman-1-2nd-printing
+  title: "Immortal Legend Batman #1 2nd Printing"
+  creator: Kyle Higgins, Mat Groom & Erica D'Urso, Dan Mora
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 40
+  cover_url: https://static.dc.com/2026-05/T2427200018301.jpg
+  check: "check: confirm full story credits, verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: immortal-legend-batman-2-cover-c-serg-ac
+  title: "Immortal Legend Batman #2 Cover C Serg Acuña Variant"
+  creator: Kyle Higgins, Mat Groom & Erica D'Urso, Dan Mora
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 40
+  cover_url: https://shop.thirdeyecomics.com/cdn/shop/files/dc-comics-comic-books-immortal-legend-batman-2-of-6-cvr-c-serg-acuna-card-stock-var-76194138936300231-0725dc216-1174354810.jpg?v=1762996969
+  check: "check: confirm full story credits, verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: immortal-legend-batman-3
+  title: "Immortal Legend Batman #3"
+  creator: Kyle Higgins, Mat Groom & Erica D'Urso, Dan Mora
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 32
+  cover_url: https://images2.imgbox.com/05/3f/cUI0fjyu_o.jpg
+  check: "check: confirm full story credits, verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: immortal-legend-batman-4
+  title: "Immortal Legend Batman #4"
+  creator: Kyle Higgins, Mat Groom & Erica D'Urso, Dan Mora
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 32
+  cover_url: https://media.forbiddenplanet.com/products/d8/62/2b096708566ab944e1e69eaff443097f8907.jpg
+  check: "check: confirm full story credits, verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: immortal-legend-batman-5
+  title: "Immortal Legend Batman #5"
+  creator: Kyle Higgins, Mat Groom & Erica D'Urso, Dan Mora
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 32
+  cover_url: https://waltscomicshop.com/cdn/shop/files/immortal-legend-batman-5-of-6-cover-a-dan-mora-5272973.jpg?v=1766833036
+  check: "check: confirm full story credits, verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: immortal-legend-batman-6
+  title: "Immortal Legend Batman #6"
+  creator: Kyle Higgins, Mat Groom & Erica D'Urso, Dan Mora
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 32
+  cover_url: https://images.squarespace-cdn.com/content/v1/690a604459b0a72a8305e915/3c92e190-c880-4668-9f12-dafd9293d8ff/Immortal-Legend-Batman-6-1.jpg?format=2500w
+  check: "check: confirm full story credits, verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: in-a-graphic-novel
+  title: "In: A Graphic Novel HC"
+  creator: Will McPhail & Will McPhail
+  type: graphic novel
+  format: hardcover collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781529316117"
+  pages: 272
+  check: ISBN confirmed from physical copy
+
+- id: it-s-lonely-at-the-centre-of-the-earth
+  title: It's Lonely at the Centre of the Earth TP
+  creator: Zoe Thorogood & Zoe Thorogood
+  type: graphic novel
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781534323865"
+  pages: 196
+  cover_url: https://atomicbooks.com/cdn/shop/products/itslonelycenterearth.jpg?v=1668444359
+  check: "check: missing verified trim size, confirm cover art matches the physical copy"
+
+- id: joker-dc-compact-comics-edition
+  title: "Joker: DC Compact Comics Edition TP"
+  creator: Brian Azzarello & Lee Bermejo
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781779527318"
+  pages: 136
+  trim: "5.5 x 8.5"
+  cover_url: https://i.ebayimg.com/images/g/6-4AAeSwZaloxL77/s-l1200.jpg
+  check: "check: confirm cover art matches the physical copy"
+
+- id: justice-1
+  title: "Justice #1"
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  cover_url: https://imgix-media.wbdndc.net/ingest/book/preview/dcbeadc7-6e04-4c4d-9875-0c284b3902a1/0e4af63a-4a2c-411b-9e48-a27c308cce8e/0.jpg
+  check: "check: complete writer and artist credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: kingdom-come-new-edition
+  title: Kingdom Come (New Edition) TP
+  creator: Mark Waid & Alex Ross
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781401290962"
+  pages: 232
+  cover_url: https://static.dc.com/dc/files/default_images/kindomecome_20thanned_5b03238ab226c4.55790776.jpg
+  check: "check: missing verified trim size, confirm cover art matches the physical copy"
+
+- id: lobo-1
+  title: "Lobo #1"
+  creator: Skottie Young & Jorge Corona
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 24
+  cover_url: https://imgix-media.wbdndc.net/ingest/book/preview/e5d9b5ec-e3aa-4414-9e1d-03c2b07cdd83/58849414-7245-46db-b62f-6ac111638f46/0.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: lobo-2
+  title: "Lobo #2"
+  creator: Skottie Young & Jorge Corona
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  pages: 20
+  cover_url: https://imgix-media.wbdndc.net/ingest/book/preview/1852ca9e-c622-4376-af97-76807f8c1755/d46c67be-fb1e-4f77-a8e6-a5d7b1ebd948/0.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: logan-black-white-blood-1
+  title: "Logan: Black, White & Blood #1"
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 44
+  cover_url: https://cdn.marvel.com/u/prod/marvel/i/mg/6/e0/6957e7ff23b30/clean.jpg
+  check: "check: verify physical page count against publisher or indicia, complete writer and artist credits, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: logan-black-white-blood-2
+  title: "Logan: Black, White & Blood #2"
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 44
+  cover_url: https://cdn.marvel.com/u/prod/marvel/i/mg/4/00/69724e9592bb1/clean.jpg
+  check: "check: verify physical page count against publisher or indicia, complete writer and artist credits, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: logan-black-white-blood-3
+  title: "Logan: Black, White & Blood #3"
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  cover_url: https://www.midtowncomics.com/images/PRODUCT/XL/2524220_xl.jpg
+  check: "check: complete writer and artist credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: logan-black-white-blood-4
+  title: "Logan: Black, White & Blood #4"
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 44
+  cover_url: https://cdn.marvel.com/u/prod/marvel/i/mg/3/80/69b42736b903b/clean.jpg
+  check: "check: verify physical page count against publisher or indicia, complete writer and artist credits, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: marc-spector-moon-knight-1
+  title: "Marc Spector: Moon Knight #1"
+  creator: Jed MacKay & Devmalya Pramanik
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  cover_url: https://www.flickeringmyth.com/wp-content/uploads/2026/02/Marc-Spector-Moon-Knight-1-1.jpg
+  check: "check: missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: marc-spector-moon-knight-2
+  title: "Marc Spector: Moon Knight #2"
+  creator: Jed MacKay & Devmalya Pramanik
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 32
+  cover_url: https://cdn.marvel.com/u/prod/marvel/i/mg/4/60/69a0876e487e3/clean.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: marc-spector-moon-knight-3
+  title: "Marc Spector: Moon Knight #3"
+  creator: Jed MacKay & Devmalya Pramanik
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 32
+  cover_url: https://images.squarespace-cdn.com/content/v1/5d56e145f80b7500016ba502/15ce5b02-fbaa-4e30-8d54-d9cb81f7fb96/IMG_2490.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: marc-spector-moon-knight-4
+  title: "Marc Spector: Moon Knight #4"
+  creator: Jed MacKay & Devmalya Pramanik
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 32
+  cover_url: https://images.comiccollectorlive.com/covers/afb/afbec404-2bd0-42c0-95f4-d5ce4ae2371b.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: marvel-dc-spider-man-superman-1-ryan-ste
+  title: "Marvel / DC: Spider-Man / Superman #1 Ryan Stegman Variant"
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  cover_url: https://www.captcancomics.ca/cdn/shop/files/75960621395500181_1200x1200_crop_center.jpg?v=1773079542
+  check: "check: complete writer and artist credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: marvel-team-up-facsimile-edition-14-cove
+  title: "Marvel Team-Up Facsimile Edition #14 Cover D Todd McFarlane Variant"
+  creator: Len Wein & Gil Kane
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  cover_url: https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c0954b2502db4101b4dbafd377be1585~tplv-fhlh96nyum-crop-webp%3A1845%3A1845.webp?dr=12190&from=2378011839&idc=useast5&ps=933b5bde&shcp=607f11de&shp=8dbd94bf&t=555f072d
+  check: "check: confirm full story credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: mister-miracle
+  title: Mister Miracle TP
+  creator: Tom King & Mitch Gerads
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781401283544"
+  pages: 320
+  cover_url: https://www.popcultcha.com.au/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/d/c/dcc28354-mister-miracle-trade-paperback.jpg
+  check: "check: missing verified trim size, confirm cover art matches the physical copy"
+
+- id: murder-falcon
+  title: Murder Falcon TP
+  creator: Daniel Warren Johnson & Daniel Warren Johnson
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781534312357"
+  pages: 224
+  cover_url: https://atomicbooks.com/cdn/shop/products/murderfalcon.jpg?v=1610145438
+  check: "check: missing verified trim size, confirm cover art matches the physical copy"
+
+- id: night-thrasher-1
+  title: "Night Thrasher #1"
+  creator: Fabian Nicieza & Javier Saltares
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  cover_url: https://i.annihil.us/u/prod/marvel/i/mg/6/c0/625448bde74c5/clean.jpg
+  check: "check: missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: nightwing-vol-1-better-than-batman
+  title: "Nightwing Vol. 1: Better Than Batman TP"
+  creator: Tim Seeley & Javier Fernández, Yanick Paquette
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781401268039"
+  pages: 176
+  cover_url: https://i5.walmartimages.com/seo/Nightwing-Vol-1-Better-Than-Batman-Rebirth-Paperback-9781401268039_3da56cc8-3ad3-498c-a4e4-9404afb1bc7d_1.75ad69f5df9d4d7b357e1b9fa0b9cf54.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768
+  check: "check: missing verified trim size, confirm cover art matches the physical copy"
+
+- id: nightwing-vol-2-back-to-bl-dhaven
+  title: "Nightwing Vol. 2: Back to Blüdhaven TP"
+  creator: Tim Seeley & Marcus To, Marcio Takara
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  cover_url: https://www.atomcomics.pl/environment/cache/images/productGfx_c1e895f23a1fb7dd117913eea0082ec7_0_0.jpg
+  check: "check: missing edition ISBN-13, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: nightwing-leaping-into-the-light-dc-comp
+  title: "Nightwing: Leaping into the Light – DC Compact Comics Edition TP"
+  creator: Tom Taylor & Bruno Redondo, Neil Edwards
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781799507703"
+  pages: 296
+  trim: "5.5 x 8.5"
+  cover_url: https://images.penguinrandomhouse.com/cover/9781799507703
+
+- id: rick-and-morty-oni-compact-comics-editio
+  title: "Rick and Morty Oni Compact Comics Edition: Ain't Nothing to F(rick) With TP"
+  creator: Kyle Starks
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9798894880303"
+  pages: 256
+  cover_url: https://images.penguinrandomhouse.com/cover/9798894880303
+  check: "check: complete writer and artist credits, missing verified trim size"
+
+- id: rick-and-morty-oni-compact-comics-editio-101
+  title: "Rick and Morty Oni Compact Comics Edition: The Unkillable Collection TP"
+  creator: Kyle Starks & Marc Ellerby
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781637158722"
+  pages: 248
+  cover_url: https://images.penguinrandomhouse.com/cover/9781637158722
+  check: "check: missing verified trim size"
+
+- id: rick-and-morty-oni-compact-comics-editio-102
+  title: "Rick and Morty Oni Compact Comics Edition: Wubba Lubba Dub-DOOM TP"
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9798894880983"
+  pages: 224
+  cover_url: https://i5.walmartimages.com/seo/Rick-and-Morty-Rick-and-Morty-Oni-Compact-Comics-Edition-Wubba-Lubba-Dub-Doom-Paperback-9798894880983_83f246ef-7241-4ad9-9afe-44ae36492b70.b5430e291b7759a70555a575ef45f1d2.jpeg?odnBg=FFFFFF&odnHeight=576&odnWidth=576
+  check: "check: complete writer and artist credits, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: soma
+  title: Soma TP
+  creator: Fernando Llor & Carles Dalmau
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781637156124"
+  cover_url: https://arenaporto.pt/12190-large_default/soma.jpg
+  check: "check: missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: spider-man-brand-new-day
+  title: "Spider-Man: Brand New Day TP"
+  creator: Dan Slott, Zeb Wells, Mark Waid & Steve McNiven, Salvador Larroca, Phil Jimenez, Chris Bachalo
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781302968663"
+  pages: 328
+  cover_url: https://images.penguinrandomhouse.com/cover/9781302968663
+  check: "check: missing verified trim size"
+
+- id: spider-man-fake-red
+  title: "Spider-Man: Fake Red TP"
+  creator: Yusuke Osawa & Yusuke Osawa
+  type: comic
+  format: manga volume
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781974738786"
+  pages: 328
+  cover_url: https://atomicbooks.com/cdn/shop/files/spidermanfakered.jpg?v=1686889940
+  check: "check: missing verified trim size, confirm cover art matches the physical copy"
+
+- id: star-wars-shadow-of-maul-1
+  title: "Star Wars: Shadow of Maul #1"
+  creator: Benjamin Percy & Madibek Musabekov
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  cover_url: https://cdn.marvel.com/u/prod/marvel/i/mg/1/90/699771407b7e8/clean.jpg
+  check: "check: missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: star-wars-shadow-of-maul-2
+  title: "Star Wars: Shadow of Maul #2"
+  creator: Benjamin Percy & Madibek Musabekov
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  pages: 36
+  cover_url: https://d2j6dbq0eux0bg.cloudfront.net/images/12324587/products/828295657/5696757504.jpg
+  check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: static-season-one-dc-compact-comics-edit
+  title: "Static: Season One – DC Compact Comics Edition TP"
+  creator: Vita Ayala & Nikolas Draper-Ivey, ChrisCross
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781799501541"
+  pages: 216
+  trim: "5.5 x 8.5"
+  cover_url: https://images.penguinrandomhouse.com/cover/9781799501541
+
+- id: summer-of-superman-special-1
+  title: "Summer of Superman Special #1"
+  creator: Joshua Williamson, Mark Waid, Dan Slott & Jorge Jiménez
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  cover_url: https://heroicdeals.com/cdn/shop/files/715b29da-115b-537e-9994-f18428498d3c.jpg?v=1759772003
+  check: "check: confirm full story credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: supergirl-woman-of-tomorrow
+  title: "Supergirl: Woman of Tomorrow TP"
+  creator: Tom King & Bilquis Evely
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781779515681"
+  pages: 224
+  cover_url: https://images.penguinrandomhouse.com/cover/9781779515681
+  check: "check: missing verified trim size"
+
+- id: superman-red-blue-2025-special-1
+  title: "Superman Red & Blue 2025 Special #1"
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 40
+  cover_url: https://comic-watch.com/wp-content/uploads/2025/10/Superman-Red-and-Blue-2025-Special-1-1-scaled.jpg
+  check: "check: verify physical page count against publisher or indicia, complete writer and artist credits, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: superman-unchained-deluxe-edition
+  title: Superman Unchained Deluxe Edition HC
+  creator: Scott Snyder & Jim Lee, Scott Williams, Dustin Nguyen
+  type: comic
+  format: hardcover collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781401257040"
+  pages: 304
+  check: "check: Confirm the 2014 ISBN against the book, missing verified trim size, missing verified cover URL"
+
+- id: superman-american-alien
+  title: "Superman: American Alien HC"
+  creator: Max Landis & Nick Dragotta, Tommy Lee Edwards, Joëlle Jones, Jae Lee, Francis Manapul, Jonathan Case, Jock
+  type: comic
+  format: hardcover collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781401262563"
+  pages: 224
+  cover_url: https://ireland.apollo.olxcdn.com/v1/files/fjk2q99ncm4w1-PT/image%3Bs%3D1056x1056
+  check: "check: missing verified trim size, confirm cover art matches the physical copy"
+
+- id: teen-titans-robin
+  title: "Teen Titans: Robin TP"
+  creator: Kami Garcia & Gabriel Picolo
+  type: comic
+  format: paperback collection
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781779512246"
+  pages: 208
+  cover_url: https://images.penguinrandomhouse.com/cover/9781779512246
+  check: "check: missing verified trim size"
+
+- id: teenage-mutant-ninja-turtles-133-cover-b
+  title: "Teenage Mutant Ninja Turtles #133 Cover B Kevin Eastman Variant"
+  creator: Sophie Campbell & Pablo Tunica
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  cover_url: https://thecomicbookshoppe.com/cdn/shop/products/STL237707.jpg?v=1665561503
+  check: "check: confirm full story credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: teenage-mutant-ninja-turtles-annual-2021
+  title: "Teenage Mutant Ninja Turtles Annual 2021 #1"
+  creator: Tom Waltz & Casey Maloney
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  cover_url: https://tmnt-ninjaturtles.com/assets/TMNT-Annual-2021_Cover-A_rich.jpg
+  check: "check: confirm full story credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: the-authority-relentless-dc-compact-comi
+  title: "The Authority: Relentless – DC Compact Comics Edition TP"
+  creator: Warren Ellis & Bryan Hitch, Philip Jimenez
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781799501992"
+  pages: 360
+  trim: "5.5 x 8.5"
+  cover_url: https://i5.walmartimages.com/seo/THE-AUTHORITY-RELENTLESS-DC-COMPACT-COMICS-EDITION-9781799501992_65014e71-9438-4dd9-9961-5acf813914d1.1dd3902a0f4c71e91e76061fff7d1365.jpeg?odnBg=FFFFFF&odnHeight=640&odnWidth=640
+  check: "check: confirm cover art matches the physical copy"
+
+- id: the-flash-a-celebration-of-75-years
+  title: "The Flash: A Celebration of 75 Years HC"
+  creator: Various writers & Various artists
+  type: comic
+  format: hardcover collection
+  status: to read
+  date_added: 2026-12-07
+  isbn: "9781401251789"
+  pages: 400
+  cover_url: https://imgix-media.wbdndc.net/ingest/book/preview/810789a4-494a-47df-ab4e-89654489a43e/546c7b41-eac1-4091-878a-b98dc8944361/0.jpg
+  check: "check: missing verified trim size, confirm cover art matches the physical copy"
+
+- id: the-one-hand-and-the-six-fingers
+  title: The One Hand and the Six Fingers TP
+  creator: Ram V, Dan Watters & Laurence Campbell, Sumit Kumar
+  type: comic
+  format: paperback collection
+  status: to read
+  date_added: 2026-12-07
+  isbn: "9781534369719"
+  pages: 280
+  cover_url: https://littledeercomics.ie/cdn/shop/files/IMG_9829.jpg?v=1753268196
+  check: "check: missing verified trim size, confirm cover art matches the physical copy"
+
+- id: the-sentry-1
+  title: "The Sentry #1"
+  creator: Paul Jenkins & Christian Rosado
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  locg: https://leagueofcomicgeeks.com/comic/4122359/the-sentry-1
+  pages: 36
+  cover_url: https://parigibooks.cdn.bibliopolis.com/pictures/36655.jpg?auto=webp&v=1697065347
+  check: "check: confirm full story credits, verify physical page count against publisher or indicia, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: the-sentry-2
+  title: "The Sentry #2"
+  creator: Paul Jenkins & Christian Rosado
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  cover_url: https://images.penguinrandomhouse.com/cover/d/75960621514000211
+  check: "check: confirm full story credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: the-uncanny-inhumans-17
+  title: "The Uncanny Inhumans #17"
+  creator: Charles Soule & Kim Jacinto
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  check: "check: confirm full story credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, missing verified cover URL"
+
+- id: these-savage-shores-compact
+  title: "These Savage Shores: Compact TP"
+  creator: Ram V & Sumit Kumar
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781638493754"
+  pages: 256
+  cover_url: https://media.graphicpolicy.com/2025/08/THESE-SAVAGE-SHORES-COMPACT.jpg
+  check: "check: missing verified trim size, confirm cover art matches the physical copy"
+
+- id: ultimate-spider-man-1-facsimile-edition-
+  title: "Ultimate Spider-Man #1 Facsimile Edition 2025"
+  creator: Jonathan Hickman & Marco Checchetto
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  cover_url: https://cdn.marvel.com/u/prod/marvel/i/mg/d/03/691635a5d2378/clean.jpg
+  check: "check: missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: v-for-vendetta-dc-compact-comics-edition
+  title: "V for Vendetta: DC Compact Comics Edition TP"
+  creator: Alan Moore & David Lloyd
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781799503132"
+  pages: 368
+  trim: "5.5 x 8.5"
+  cover_url: https://images.penguinrandomhouse.com/cover/9781799503132
+
+- id: watchmen-dc-compact-comics-edition
+  title: "Watchmen: DC Compact Comics Edition TP"
+  creator: Alan Moore & Dave Gibbons
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781779527325"
+  pages: 416
+  trim: "5.5 x 8.5"
+  cover_url: https://www.nationalbookstore.com/244086-thickbox_default/watchmen-dc-compact-comics-edition-by-alan-moore-dave-gibbons-trade-paperback.jpg
+  check: "check: confirm cover art matches the physical copy"
+
+- id: wonder-man-17
+  title: "Wonder Man #17"
+  creator: Gerard Jones & Jeff Johnson
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  check: "check: missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, missing verified cover URL"
+
+- id: wonder-woman-blood-and-guts-dc-compact-c
+  title: "Wonder Woman: Blood and Guts – DC Compact Comics Edition TP"
+  creator: Brian Azzarello & Cliff Chiang, Tony Akins
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781799502494"
+  pages: 280
+  trim: "5.5 x 8.5"
+  check: "check: missing verified cover URL"
+
+- id: wonder-woman-black-gold-2026-special-1
+  title: "Wonder Woman: Black & Gold 2026 Special #1"
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  check: "check: complete writer and artist credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, missing verified cover URL"
+
+- id: wonder-woman-earth-one-dc-compact-comics
+  title: "Wonder Woman: Earth One – DC Compact Comics Edition TP"
+  creator: Grant Morrison & Yanick Paquette
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781779527332"
+  pages: 376
+  trim: "5.5 x 8.5"
+  cover_url: https://images.penguinrandomhouse.com/cover/9781779527332
+
+- id: x-men-annual-1
+  title: "X-Men Annual #1"
+  creator: Jed MacKay & Netho Diaz
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  cover_url: https://i.ebayimg.com/images/g/h8oAAeSwmJBpvOYj/s-l1600.jpg
+  check: "check: confirm full story credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: x-men-united-1
+  title: "X-Men United #1"
+  creator: Eve L. Ewing & Tiago Palma
+  type: comic
+  format: single issue
+  status: finished
+  date_added: 2026-12-07
+  pages: 36
+  cover_url: https://myshopville.com/cdn/shop/files/X-Men-United-_1-Stefano-Caselli-CVR-A-2026-Comic-Book-Front.jpg?v=1771037155
+  check: "check: confirm full story credits, verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
+
+- id: x-men-united-2
+  title: "X-Men United #2"
+  creator: Eve L. Ewing & Tiago Palma
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  check: "check: confirm full story credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, missing verified cover URL"
+
+- id: x-men-united-3
+  title: "X-Men United #3"
+  creator: Eve L. Ewing & Tiago Palma
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  check: "check: confirm full story credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, missing verified cover URL"
+
+- id: x-treme-x-men-1
+  title: "X-Treme X-Men #1"
+  creator: Chris Claremont & Salvador Larroca
+  type: comic
+  format: single issue
+  status: to read
+  date_added: 2026-12-07
+  check: "check: missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, missing verified cover URL"
+
+- id: y-the-last-man-unmanned-dc-compact-comic
+  title: "Y: The Last Man – Unmanned: DC Compact Comics Edition TP"
+  creator: Brian K. Vaughan & Pia Guerra
+  type: comic
+  format: compact edition
+  status: finished
+  date_added: 2026-12-07
+  isbn: "9781799502890"
+  pages: 256
+  trim: "5.5 x 8.5"
+  cover_url: https://images.penguinrandomhouse.com/cover/9781799502890

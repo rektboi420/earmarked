@@ -1,0 +1,15 @@
+{
+  "name": "earmarked",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "covers": "node scripts/covers.mjs",
+    "contact-sheet": "node scripts/contact-sheet.mjs",
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.34.5",
+    "yaml": "^2.8.1"
+  }
+}
