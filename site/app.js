@@ -102,7 +102,7 @@
         <div class="stamp mono">${stamp}</div>
       </div>`;
     overlay.setAttribute("aria-label", `Library card: ${m.t}`);
-    if (backTo) body.querySelector(".back").addEventListener("click", () => stack(backTo));
+    if (backTo) body.querySelector(".back").addEventListener("click", () => { stack(backTo); putback.focus(); });
   }
 
   function stack(d) {
@@ -135,15 +135,40 @@
   }
   objs.forEach((o) => o.addEventListener("click", () => open(DATA.objects[o.dataset.key])));
   putback.addEventListener("click", close);
-  overlay.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") close();
+  // listen on the whole page: clicking inside a card or "back to the stack" can drop focus to <body>
+  document.addEventListener("keydown", (e) => {
+    if (overlay.hidden) return;
+    if (e.key === "Escape") { e.preventDefault(); close(); return; }
     if (e.key === "Tab") {
       const f = [...overlay.querySelectorAll("button")];
       const i = f.indexOf(document.activeElement);
-      if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); }
+      if (i < 0) { e.preventDefault(); f[0].focus(); }
+      else if (e.shiftKey && i === 0) { e.preventDefault(); f[f.length - 1].focus(); }
       else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); }
     }
   });
+
+  // ---------- reader counter ----------
+  // A real count of visitors, kept by the free Abacus counter (no account, no cookies).
+  // Each browser is counted once and remembers its number; local previews only read it.
+  (function counter() {
+    const el = document.querySelector(".digits");
+    if (!el) return;
+    const URL_BASE = "https://abacus.jasoncameron.dev", NS = "em-04228b4a", KEY = "readers", STORE = "earmarked:reader";
+    const show = (n) => { el.textContent = String(n).padStart(6, "0"); };
+    let mine = null;
+    try { mine = localStorage.getItem(STORE); } catch {}
+    if (mine) return show(mine);
+    const local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === "file:";
+    fetch(`${URL_BASE}/${local ? "get" : "hit"}/${NS}/${KEY}`)
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((j) => {
+        if (!Number.isFinite(j.value)) return;
+        show(j.value);
+        if (!local) try { localStorage.setItem(STORE, String(j.value)); } catch {}
+      })
+      .catch(() => {}); // if the counter is unreachable the dots simply stay
+  })();
 
   // ---------- go ----------
   const initial = location.hash.slice(1);

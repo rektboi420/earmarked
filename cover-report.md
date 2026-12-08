@@ -1,10 +1,10 @@
 # Cover report
 
-Generated 2026-12-07 22:39 UTC by `scripts/covers.mjs`. Nothing here is invented: every value says where it came from in `data/generated.json`.
+Generated 2026-12-08 11:47 UTC by `scripts/covers.mjs`. Nothing here is invented: every value says where it came from in `data/generated.json`.
 
-**136 items.** 136 have a cover, 0 don't. 0 of the covers are the old fallback images because every fetch failed.
+**135 items.** 135 have a cover, 0 don't. 0 of the covers are the old fallback images because every fetch failed.
 
-Covers by source: Penguin Random House 18 · Open Library 3 · sheet cover url 85 · your image (covers/manual) 30
+Covers by source: Penguin Random House 18 · Open Library 3 · sheet cover url 74 · your image (covers/manual) 40
 
 ## No cover (0)
 
@@ -22,7 +22,7 @@ League of Comic Geeks is behind a bot check, so variant covers could not be matc
 
 - **DC / Marvel: Superman / Spider-Man #1 Cover G Gabriele Dell'Otto Variant** (`dc-marvel-superman-spider-man-1-cover-g-`): from sheet cover url
 - **Daredevil #1 NetEase Games Marvel Rivals Blind Bag Variant** (`daredevil-1-netease-games-marvel-rivals-`): from sheet cover url. **Blind bag: check it is the Marvel Rivals cover you own.**
-- **God is Dead #6 Rafael Ortiz Carnage Wraparound Variant** (`god-is-dead-6-rafael-ortiz-carnage-wrapa`): from sheet cover url
+- **God is Dead #6 Rafael Ortiz Carnage Wraparound Variant** (`god-is-dead-6-rafael-ortiz-carnage-wrapa`): from your image (covers/manual)
 - **Immortal Legend Batman #1 2nd Printing** (`immortal-legend-batman-1-2nd-printing`): from sheet cover url
 - **Immortal Legend Batman #2 Cover C Serg Acuña Variant** (`immortal-legend-batman-2-cover-c-serg-ac`): from sheet cover url
 - **Marvel / DC: Spider-Man / Superman #1 Ryan Stegman Variant** (`marvel-dc-spider-man-superman-1-ryan-ste`): from your image (covers/manual)
@@ -30,16 +30,15 @@ League of Comic Geeks is behind a bot check, so variant covers could not be matc
 - **Teenage Mutant Ninja Turtles #133 Cover B Kevin Eastman Variant** (`teenage-mutant-ninja-turtles-133-cover-b`): from sheet cover url
 - **Ultimate Spider-Man #1 Facsimile Edition 2025** (`ultimate-spider-man-1-facsimile-edition-`): from sheet cover url
 
-## Other things that look uncertain (6)
+## Other things that look uncertain (5)
 
 - **Dear Historian** (`historian`): graphic novel in hardcover: no publisher size found, used the collection size; cover shape differs from trim size by 11% (wrong image or wrong size?)
 - **Absolute Jafar TP** (`absolute-jafar`): cover shape differs from trim size by 26% (wrong image or wrong size?)
-- **God is Dead #6 Rafael Ortiz Carnage Wraparound Variant** (`god-is-dead-6-rafael-ortiz-carnage-wrapa`): wraparound: kept the right (front) half
 - **In: A Graphic Novel HC** (`in-a-graphic-novel`): cover shape differs from trim size by 25% (wrong image or wrong size?)
 - **Soma TP** (`soma`): cover shape differs from trim size by 9% (wrong image or wrong size?)
 - **These Savage Shores: Compact TP** (`these-savage-shores-compact`): compact edition that isn't DC/Oni: used the DC/Oni compact size
 
-## Low resolution (fine on the collage, soft when opened) (17)
+## Low resolution (fine on the collage, soft when opened) (16)
 
 No source had a cover at least 700px tall. A better `cover_url:` fixes any of these.
 
@@ -48,7 +47,6 @@ No source had a cover at least 700px tall. A better `cover_url:` fixes any of th
 - **Still in a Dream** (`dream`): (260×400) from Penguin Random House
 - **Dungeon Crawler Carl** (`dcc1`): (248×378) from Penguin Random House
 - **Carl's Doomsday Scenario** (`dcc2`): (241×371) from Penguin Random House
-- **Bleeding Hearts #2** (`bleeding-hearts-2`): (450×692) from sheet cover url
 - **DCeased: DC Compact Comics Edition TP** (`dceased-dc-compact-comics-edition`): (449×671) from Penguin Random House
 - **Daredevil #2** (`daredevil-2`): (287×444) from your image (covers/manual)
 - **Exquisite Corpses Vol. 2 TP** (`exquisite-corpses-vol-2`): (260×388) from Penguin Random House

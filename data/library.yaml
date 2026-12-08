@@ -299,7 +299,7 @@
   status: finished
   date_added: 2026-12-07
   pages: 24
-  cover_url: https://www.flickeringmyth.com/comic-book-preview-batman-static-beyond-2/batman-static-beyond-2-2/
+  cover_url: https://static.dc.com/2025-12/T2392800025001_000_HD_HD.jpg
   check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
 
 - id: batman-static-beyond-3
@@ -310,7 +310,7 @@
   status: finished
   date_added: 2026-12-07
   pages: 24
-  cover_url: https://www.midtowncomics.com/images/PRODUCT/XL/2512080_xl.jpg
+  cover_url: https://static.dc.com/2026-02/T2392800035001.jpg
   check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
 
 - id: batman-static-beyond-4
@@ -402,7 +402,7 @@
   status: finished
   date_added: 2026-12-07
   pages: 22
-  cover_url: https://imgix-media.wbdndc.net/ingest/book/preview/b1348039-1fe7-4caf-96f4-7197595055ec/2a587e5a-536c-4e73-9d7d-dce80de68452/0.jpg
+  cover_url: https://static.dc.com/2026-04/T2457300025001.jpg
   check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
 
 - id: batwoman-elegy-dc-compact-comics-edition
@@ -455,7 +455,7 @@
   status: finished
   date_added: 2026-12-07
   pages: 22
-  cover_url: https://sifitoys.com/cdn/shop/files/dc-comics-inc-bleeding-hearts-2-cover-c-dillon-snook-card-stock-variant-mature-1213443070.jpg?v=1766965870&width=2048
+  cover_url: https://static.dc.com/2026-03/T2343700025001.jpg
   check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
 
 - id: bleeding-hearts-3
@@ -644,7 +644,7 @@
   date_added: 2026-12-07
   locg: https://leagueofcomicgeeks.com/comic/7603750/end-of-life-1
   pages: 30
-  cover_url: https://image.keycollectorcomics.com/media/784e3d81-0b73-4938-8f3a-eaec62c92bbb.jpg
+  cover_url: https://static.dc.com/2026-02/T2343500015001.jpg
   check: "check: verify physical page count against publisher or indicia, missing verified trim size, confirm cover art matches the physical copy"
 
 - id: end-of-life-2
@@ -729,12 +729,12 @@
 
 - id: god-is-dead-6-rafael-ortiz-carnage-wrapa
   title: "God is Dead #6 Rafael Ortiz Carnage Wraparound Variant"
-  creator: Mike Costa & Juan Frigeri
+  creator: Mike Costa & Di Amorim
   type: comic
   format: single issue
   status: to read
   date_added: 2026-12-07
-  cover_url: https://iwt.sfo2.cdn.digitaloceanspaces.com/cbr-covers/ea60f70ea4b88a50ccb65ddee5273a92_xl.jpg
+  cover_url: https://www.midtowncomics.com/images/PRODUCT/XL/1313198_xl.jpg
   check: "check: confirm full story credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
 
 - id: harley-quinn-the-gotham-city-sirens-dc-c
@@ -887,15 +887,6 @@
   cover_url: https://i.ebayimg.com/images/g/6-4AAeSwZaloxL77/s-l1200.jpg
   check: "check: confirm cover art matches the physical copy"
 
-- id: justice-1
-  title: "Justice #1"
-  type: comic
-  format: single issue
-  status: to read
-  date_added: 2026-12-07
-  cover_url: https://imgix-media.wbdndc.net/ingest/book/preview/dcbeadc7-6e04-4c4d-9875-0c284b3902a1/0e4af63a-4a2c-411b-9e48-a27c308cce8e/0.jpg
-  check: "check: complete writer and artist credits, missing League of Comic Geeks issue URL, missing physical page count, missing verified trim size, confirm cover art matches the physical copy"
-
 - id: kingdom-come-new-edition
   title: Kingdom Come (New Edition) TP
   creator: Mark Waid & Alex Ross
@@ -905,7 +896,7 @@
   date_added: 2026-12-07
   isbn: "9781401290962"
   pages: 232
-  cover_url: https://static.dc.com/dc/files/default_images/kindomecome_20thanned_5b03238ab226c4.55790776.jpg
+  cover_url: https://images.penguinrandomhouse.com/cover/tif/9781401290962
   check: "check: missing verified trim size, confirm cover art matches the physical copy"
 
 - id: lobo-1
@@ -916,7 +907,7 @@
   status: finished
   date_added: 2026-12-07
   pages: 24
-  cover_url: https://imgix-media.wbdndc.net/ingest/book/preview/e5d9b5ec-e3aa-4414-9e1d-03c2b07cdd83/58849414-7245-46db-b62f-6ac111638f46/0.jpg
+  cover_url: https://static.dc.com/2026-03/T2521100015001.jpg
   check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
 
 - id: lobo-2
@@ -927,7 +918,7 @@
   status: to read
   date_added: 2026-12-07
   pages: 20
-  cover_url: https://imgix-media.wbdndc.net/ingest/book/preview/1852ca9e-c622-4376-af97-76807f8c1755/d46c67be-fb1e-4f77-a8e6-a5d7b1ebd948/0.jpg
+  cover_url: https://static.dc.com/2026-04/T2521100025001.jpg
   check: "check: verify physical page count against publisher or indicia, missing League of Comic Geeks issue URL, missing verified trim size, confirm cover art matches the physical copy"
 
 - id: logan-black-white-blood-1
@@ -1335,7 +1326,7 @@
   date_added: 2026-12-07
   locg: https://leagueofcomicgeeks.com/comic/4122359/the-sentry-1
   pages: 36
-  cover_url: https://parigibooks.cdn.bibliopolis.com/pictures/36655.jpg?auto=webp&v=1697065347
+  cover_url: https://cdn.marvel.com/u/prod/marvel/i/mg/7/50/69a087966d2fd.jpg
   check: "check: confirm full story credits, verify physical page count against publisher or indicia, missing verified trim size, confirm cover art matches the physical copy"
 
 - id: the-sentry-2

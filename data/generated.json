@@ -773,22 +773,21 @@
    }
   },
   "batman-static-beyond-2": {
-   "key": "029d22ba0f41",
-   "checkedAt": "2026-12-07T18:23:06.526Z",
+   "key": "dc55c1ced960",
+   "checkedAt": "2026-12-08T11:47:10.908Z",
    "attempts": [
-    "sheet cover url: ok",
-    "League of Comic Geeks: no issue link in library.yaml (site search is behind a bot check)"
+    "your image (covers/manual): ok"
    ],
    "notes": [],
-   "spine": "#f2dea9",
-   "spineText": "#1b1a17",
+   "spine": "#191312",
+   "spineText": "#f6f3ea",
    "cover": "covers/batman-static-beyond-2.webp",
    "coverPx": [
     585,
     900
    ],
-   "coverSource": "sheet cover url",
-   "coverUrl": "https://www.flickeringmyth.com/comic-book-preview-batman-static-beyond-2/batman-static-beyond-2-2/",
+   "coverSource": "your image (covers/manual)",
+   "coverUrl": "covers/manual/batman-static-beyond-2.jpg",
    "ok": true,
    "fallback": false,
    "trim": {
@@ -802,22 +801,23 @@
    }
   },
   "batman-static-beyond-3": {
-   "key": "a424b11e004d",
-   "checkedAt": "2026-12-07T18:23:07.935Z",
+   "key": "27495dd53686",
+   "checkedAt": "2026-12-08T11:47:10.935Z",
    "attempts": [
-    "sheet cover url: ok",
-    "League of Comic Geeks: no issue link in library.yaml (site search is behind a bot check)"
+    "your image (covers/manual): ok"
    ],
-   "notes": [],
-   "spine": "#020203",
+   "notes": [
+    "trimmed border"
+   ],
+   "spine": "#1e271a",
    "spineText": "#f6f3ea",
    "cover": "covers/batman-static-beyond-3.webp",
    "coverPx": [
-    585,
+    591,
     900
    ],
-   "coverSource": "sheet cover url",
-   "coverUrl": "https://www.midtowncomics.com/images/PRODUCT/XL/2512080_xl.jpg",
+   "coverSource": "your image (covers/manual)",
+   "coverUrl": "covers/manual/batman-static-beyond-3.jpg",
    "ok": true,
    "fallback": false,
    "trim": {
@@ -1044,22 +1044,21 @@
    }
   },
   "batwoman-2": {
-   "key": "306e5b33244a",
-   "checkedAt": "2026-12-07T18:23:09.026Z",
+   "key": "e27052e7d498",
+   "checkedAt": "2026-12-08T11:47:10.848Z",
    "attempts": [
-    "sheet cover url: ok",
-    "League of Comic Geeks: no issue link in library.yaml (site search is behind a bot check)"
+    "your image (covers/manual): ok"
    ],
    "notes": [],
-   "spine": "#278983",
-   "spineText": "#1b1a17",
+   "spine": "#090806",
+   "spineText": "#f6f3ea",
    "cover": "covers/batwoman-2.webp",
    "coverPx": [
     585,
     900
    ],
-   "coverSource": "sheet cover url",
-   "coverUrl": "https://imgix-media.wbdndc.net/ingest/book/preview/b1348039-1fe7-4caf-96f4-7197595055ec/2a587e5a-536c-4e73-9d7d-dce80de68452/0.jpg",
+   "coverSource": "your image (covers/manual)",
+   "coverUrl": "covers/manual/batwoman-2.jpg",
    "ok": true,
    "fallback": false,
    "trim": {
@@ -1189,24 +1188,21 @@
    }
   },
   "bleeding-hearts-2": {
-   "key": "125d48d303a7",
-   "checkedAt": "2026-12-07T18:23:09.299Z",
+   "key": "e401154e95e5",
+   "checkedAt": "2026-12-08T11:47:10.964Z",
    "attempts": [
-    "sheet cover url: ok but low-res (450×692)",
-    "League of Comic Geeks: no issue link in library.yaml (site search is behind a bot check)"
+    "your image (covers/manual): ok"
    ],
-   "notes": [
-    "low resolution (450×692)"
-   ],
-   "spine": "#050405",
+   "notes": [],
+   "spine": "#794635",
    "spineText": "#f6f3ea",
    "cover": "covers/bleeding-hearts-2.webp",
    "coverPx": [
     585,
     900
    ],
-   "coverSource": "sheet cover url",
-   "coverUrl": "https://sifitoys.com/cdn/shop/files/dc-comics-inc-bleeding-hearts-2-cover-c-dillon-snook-card-stock-variant-mature-1213443070.jpg?v=1766965870&width=2048",
+   "coverSource": "your image (covers/manual)",
+   "coverUrl": "covers/manual/bleeding-hearts-2.jpg",
    "ok": true,
    "fallback": false,
    "trim": {
@@ -1702,23 +1698,21 @@
    }
   },
   "end-of-life-1": {
-   "key": "5223c775daf8",
-   "checkedAt": "2026-12-07T18:23:21.664Z",
+   "key": "c19828da161d",
+   "checkedAt": "2026-12-08T11:47:10.990Z",
    "attempts": [
-    "sheet cover url: ok"
+    "your image (covers/manual): ok"
    ],
-   "notes": [
-    "trimmed border"
-   ],
-   "spine": "#e61e28",
-   "spineText": "#f6f3ea",
+   "notes": [],
+   "spine": "#b9aaab",
+   "spineText": "#1b1a17",
    "cover": "covers/end-of-life-1.webp",
    "coverPx": [
-    575,
+    585,
     900
    ],
-   "coverSource": "sheet cover url",
-   "coverUrl": "https://image.keycollectorcomics.com/media/784e3d81-0b73-4938-8f3a-eaec62c92bbb.jpg",
+   "coverSource": "your image (covers/manual)",
+   "coverUrl": "covers/manual/end-of-life-1.jpg",
    "ok": true,
    "fallback": false,
    "trim": {
@@ -1943,24 +1937,21 @@
    }
   },
   "god-is-dead-6-rafael-ortiz-carnage-wrapa": {
-   "key": "7c83b31045eb",
-   "checkedAt": "2026-12-07T18:23:22.917Z",
+   "key": "9b12c90830a2",
+   "checkedAt": "2026-12-08T11:47:11.010Z",
    "attempts": [
-    "sheet cover url: ok",
-    "League of Comic Geeks: no issue link in library.yaml (site search is behind a bot check)"
+    "your image (covers/manual): ok"
    ],
-   "notes": [
-    "wraparound: kept the right (front) half"
-   ],
-   "spine": "#876c64",
+   "notes": [],
+   "spine": "#2b4827",
    "spineText": "#f6f3ea",
    "cover": "covers/god-is-dead-6-rafael-ortiz-carnage-wrapa.webp",
    "coverPx": [
-    582,
+    578,
     900
    ],
-   "coverSource": "sheet cover url",
-   "coverUrl": "https://iwt.sfo2.cdn.digitaloceanspaces.com/cbr-covers/ea60f70ea4b88a50ccb65ddee5273a92_xl.jpg",
+   "coverSource": "your image (covers/manual)",
+   "coverUrl": "covers/manual/god-is-dead-6-rafael-ortiz-carnage-wrapa.jpg",
    "ok": true,
    "fallback": false,
    "trim": {
@@ -2374,52 +2365,22 @@
     "source": "library.yaml"
    }
   },
-  "justice-1": {
-   "key": "6c98f1732b76",
-   "checkedAt": "2026-12-07T18:23:29.856Z",
-   "attempts": [
-    "sheet cover url: ok",
-    "League of Comic Geeks: no issue link in library.yaml (site search is behind a bot check)"
-   ],
-   "notes": [],
-   "spine": "#1a57a7",
-   "spineText": "#f6f3ea",
-   "cover": "covers/justice-1.webp",
-   "coverPx": [
-    585,
-    900
-   ],
-   "coverSource": "sheet cover url",
-   "coverUrl": "https://imgix-media.wbdndc.net/ingest/book/preview/dcbeadc7-6e04-4c4d-9875-0c284b3902a1/0e4af63a-4a2c-411b-9e48-a27c308cce8e/0.jpg",
-   "ok": true,
-   "fallback": false,
-   "trim": {
-    "w": 6.625,
-    "h": 10.25,
-    "source": "default for single issue"
-   },
-   "pages": {
-    "n": 32,
-    "source": "default for single issue"
-   }
-  },
   "kingdom-come-new-edition": {
-   "key": "52c0dd7973c8",
-   "checkedAt": "2026-12-07T18:23:30.136Z",
+   "key": "873a84538dd4",
+   "checkedAt": "2026-12-08T11:47:11.455Z",
    "attempts": [
-    "sheet cover url: ok",
-    "League of Comic Geeks: no issue link in library.yaml (site search is behind a bot check)"
+    "your image (covers/manual): ok"
    ],
    "notes": [],
-   "spine": "#96ca68",
+   "spine": "#d5dee8",
    "spineText": "#1b1a17",
    "cover": "covers/kingdom-come-new-edition.webp",
    "coverPx": [
-    583,
+    580,
     900
    ],
-   "coverSource": "sheet cover url",
-   "coverUrl": "https://static.dc.com/dc/files/default_images/kindomecome_20thanned_5b03238ab226c4.55790776.jpg",
+   "coverSource": "your image (covers/manual)",
+   "coverUrl": "covers/manual/kingdom-come-new-edition.jpg",
    "ok": true,
    "fallback": false,
    "trim": {
@@ -2433,22 +2394,21 @@
    }
   },
   "lobo-1": {
-   "key": "660e09da4a06",
-   "checkedAt": "2026-12-07T18:23:30.505Z",
+   "key": "29bb8730d1f3",
+   "checkedAt": "2026-12-08T11:47:11.480Z",
    "attempts": [
-    "sheet cover url: ok",
-    "League of Comic Geeks: no issue link in library.yaml (site search is behind a bot check)"
+    "your image (covers/manual): ok"
    ],
    "notes": [],
-   "spine": "#282b29",
-   "spineText": "#f6f3ea",
+   "spine": "#fefefe",
+   "spineText": "#1b1a17",
    "cover": "covers/lobo-1.webp",
    "coverPx": [
     585,
     900
    ],
-   "coverSource": "sheet cover url",
-   "coverUrl": "https://imgix-media.wbdndc.net/ingest/book/preview/e5d9b5ec-e3aa-4414-9e1d-03c2b07cdd83/58849414-7245-46db-b62f-6ac111638f46/0.jpg",
+   "coverSource": "your image (covers/manual)",
+   "coverUrl": "covers/manual/lobo-1.jpg",
    "ok": true,
    "fallback": false,
    "trim": {
@@ -2462,24 +2422,21 @@
    }
   },
   "lobo-2": {
-   "key": "c8faf5c0057e",
-   "checkedAt": "2026-12-07T18:23:30.901Z",
+   "key": "15c2bdf771de",
+   "checkedAt": "2026-12-08T11:47:11.559Z",
    "attempts": [
-    "sheet cover url: ok",
-    "League of Comic Geeks: no issue link in library.yaml (site search is behind a bot check)"
+    "your image (covers/manual): ok"
    ],
-   "notes": [
-    "trimmed border"
-   ],
-   "spine": "#020202",
+   "notes": [],
+   "spine": "#171615",
    "spineText": "#f6f3ea",
    "cover": "covers/lobo-2.webp",
    "coverPx": [
-    568,
+    585,
     900
    ],
-   "coverSource": "sheet cover url",
-   "coverUrl": "https://imgix-media.wbdndc.net/ingest/book/preview/1852ca9e-c622-4376-af97-76807f8c1755/d46c67be-fb1e-4f77-a8e6-a5d7b1ebd948/0.jpg",
+   "coverSource": "your image (covers/manual)",
+   "coverUrl": "covers/manual/lobo-2.jpg",
    "ok": true,
    "fallback": false,
    "trim": {
@@ -3587,23 +3544,21 @@
    }
   },
   "the-sentry-1": {
-   "key": "0e46c5087118",
-   "checkedAt": "2026-12-07T18:24:15.684Z",
+   "key": "eed624c1710e",
+   "checkedAt": "2026-12-08T11:47:11.490Z",
    "attempts": [
-    "sheet cover url: ok"
+    "your image (covers/manual): ok"
    ],
-   "notes": [
-    "trimmed border"
-   ],
-   "spine": "#2c222a",
+   "notes": [],
+   "spine": "#020202",
    "spineText": "#f6f3ea",
    "cover": "covers/the-sentry-1.webp",
    "coverPx": [
-    609,
+    586,
     900
    ],
-   "coverSource": "sheet cover url",
-   "coverUrl": "https://parigibooks.cdn.bibliopolis.com/pictures/36655.jpg?auto=webp&v=1697065347",
+   "coverSource": "your image (covers/manual)",
+   "coverUrl": "covers/manual/the-sentry-1.jpg",
    "ok": true,
    "fallback": false,
    "trim": {
