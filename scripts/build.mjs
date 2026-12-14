@@ -329,17 +329,20 @@ function digitalList() {
 }
 
 // ---------- last updated by hand ----------
+// "last updated by hand": the last time a person (not the build bot) changed the list
+// itself (library.yaml or digital.yaml), in Mumbai time. Code-only changes don't count.
 function lastHandUpdate() {
+  const fmt = (d) => new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", day: "2-digit", month: "2-digit", year: "numeric" }).format(d).replace(/\//g, ".");
+  const human = (cmd) => {
+    const log = execSync(cmd, { cwd: ROOT, encoding: "utf8" }).trim().split("\n").filter(Boolean);
+    const hit = log.map((l) => l.split("|")).find(([an]) => !/github-actions|\[bot\]/i.test(an));
+    return hit ? new Date(+hit[1] * 1000) : null;
+  };
   try {
-    const log = execSync('git log -n 50 --format="%an|%cs"', { cwd: ROOT, encoding: "utf8" }).trim().split("\n");
-    const human = log.map((l) => l.split("|")).find(([an]) => !/github-actions|\[bot\]/i.test(an));
-    const d = (human || log[0].split("|"))[1];
-    const [y, m, dd] = d.split("-");
-    return `${dd}.${m}.${y}`;
-  } catch {
-    const d = new Date();
-    return `${String(d.getDate()).padStart(2, "0")}.${String(d.getMonth() + 1).padStart(2, "0")}.${d.getFullYear()}`;
-  }
+    const d = human('git log -n 200 --format="%an|%ct" -- data/library.yaml data/digital.yaml') || human('git log -n 50 --format="%an|%ct"');
+    if (d) return fmt(d);
+  } catch {}
+  return fmt(new Date());
 }
 
 // ---------- html ----------
