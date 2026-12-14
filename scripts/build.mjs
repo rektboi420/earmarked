@@ -141,6 +141,7 @@ const liveKeys = new Set(objects.map((o) => o.key));
 for (const [key, cell] of Object.entries(saved.cells)) {
   const o = objects.find((x) => x.key === key);
   if (!o || o.st !== cell.st) continue;
+  if (cell.land) { placed.set(key, cell); continue; } // landed on top: owns no grid cell
   const k = `${cell.c},${cell.r}`;
   if (taken.has(k)) continue;
   taken.set(k, key);
