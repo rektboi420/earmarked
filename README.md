@@ -21,7 +21,7 @@ Everything on the site lives in one file: [`data/library.yaml`](data/library.yam
 
 3. Tap **Commit changes**.
 
-That's it. The cover, page count, size and spine colour are looked up from the ISBN, and `date_added` is filled in for you. The newest thing in **to read** sits on top of that pile.
+That's it. The cover, page count, size and spine colour are looked up from the ISBN, and `date_added` is filled in for you. New things land on top of their cluster (reading, to read or finished) on the homepage, and the newest thing in **to read** sits on top of that pile.
 
 - `id`: lowercase words joined with dashes. It must be unique and must never change once it's in use, because it's how the cover and position are remembered.
 - `type`: `book`, `comic` or `graphic novel`.
@@ -35,7 +35,7 @@ If something else is wrong, the build stops and the site keeps showing the last 
 
 ## Change a status
 
-Find the item in `data/library.yaml`, change its `status:` line (for example `to read` → `finished`) and commit. It moves to its new cluster; nothing else on the page moves.
+Find the item in `data/library.yaml`, change its `status:` line (for example `to read` → `finished`) and commit. It lands on top of its new cluster, near the top of the page; nothing else on the page moves.
 
 ## Covers
 

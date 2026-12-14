@@ -14,7 +14,7 @@
   creator: Martin Amis
   type: book
   format: paperback
-  status: reading
+  status: finished
   date_added: 2026-12-07
   isbn: "9780099461883"
   pages: 464
@@ -238,7 +238,7 @@
   creator: Deniz Camp & Eric Zawadzki
   type: comic
   format: paperback collection
-  status: to read
+  status: reading
   date_added: 2026-12-07
   isbn: "9781534330948"
   pages: 136
